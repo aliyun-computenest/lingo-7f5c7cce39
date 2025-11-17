@@ -1,0 +1,70 @@
+{
+  "campaigns": [
+    {
+      "id": 1,
+      "name": "夏季新品推广",
+      "status": "active",
+      "startDate": "2023-06-01",
+      "endDate": "2023-08-31",
+      "budget": 50000,
+      "spent": 32000,
+      "impressions": 1250000,
+      "clicks": 45000,
+      "conversions": 1200,
+      "roi": 3.2
+    },
+    {
+      "id": 2,
+      "name": "品牌周年庆活动",
+      "status": "completed",
+      "startDate": "2023-05-01",
+      "endDate": "2023-05-31",
+      "budget": 30000,
+      "spent": 28500,
+      "impressions": 980000,
+      "clicks": 32000,
+      "conversions": 850,
+      "roi": 2.8
+    },
+    {
+      "id": 3,
+      "name": "节日限时优惠",
+      "status": "planned",
+      "startDate": "2023-12-01",
+      "endDate": "2023-12-25",
+      "budget": 45000,
+      "spent": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
+      "roi": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": 1,
+      "name": "电商促销横幅",
+      "category": "banner",
+      "preview": "/placeholder-banner.jpg"
+    },
+    {
+      "id": 2,
+      "name": "社交媒体海报",
+      "category": "social",
+      "preview": "/placeholder-social.jpg"
+    },
+    {
+      "id": 3,
+      "name": "邮件营销模板",
+      "category": "email",
+      "preview": "/placeholder-email.jpg"
+    }
+  ],
+  "analytics": {
+    "totalCampaigns": 24,
+    "activeCampaigns": 3,
+    "conversionRate": 4.2,
+    "avgROi": 3.1,
+    "monthlyGrowth": 12.5
+  }
+}
